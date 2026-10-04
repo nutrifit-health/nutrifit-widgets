@@ -4,9 +4,9 @@
 
 [![npm](https://img.shields.io/npm/v/@nutrifit/widgets)](https://www.npmjs.com/package/@nutrifit/widgets) [![GitHub Release](https://img.shields.io/github/v/release/nutrifit-health/nutrifit-widgets)](https://github.com/nutrifit-health/nutrifit-widgets/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/LICENSE)
 
-Embed 49 nutrition, fitness, laboratory and lifestyle calculators on your website with React components, a JavaScript snippet or a plain iframe. Start with TDEE and calorie needs, macros, water intake, body composition or dish nutrition.
+Embed 50 nutrition, fitness, laboratory and lifestyle calculators on your website with React components, a JavaScript snippet or a plain iframe. Start with TDEE and calorie needs, macros, water intake, body composition or dish nutrition.
 
-**[Try the widgets](https://nutrifit.health/embed/calculators/tdee?lang=en&theme=auto)** · [Macros](https://nutrifit.health/embed/calculators/macros?lang=en&theme=auto) · [Water](https://nutrifit.health/embed/calculators/water?lang=en&theme=auto) · [All 49 calculators](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/en/CALCULATORS.md) · [Appearance](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/en/APPEARANCE.md)
+**[Try the widgets](https://nutrifit.health/embed/calculators/tdee?lang=en&theme=auto)** · [Macros](https://nutrifit.health/embed/calculators/macros?lang=en&theme=auto) · [Water](https://nutrifit.health/embed/calculators/water?lang=en&theme=auto) · [All 50 calculators](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/en/CALCULATORS.md) · [Appearance](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/en/APPEARANCE.md)
 
 ![Integration overview: calculators, embedding options and supported features](https://raw.githubusercontent.com/nutrifit-health/nutrifit-widgets/main/docs/assets/widget-overview-en.svg)
 
@@ -131,6 +131,7 @@ Free catalog widgets can request the existing branded server PDF. It is a snapsh
 | `debq` | [Eating behaviour: modified DEBQ adaptation](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/en/calculators/debq.md) | 33 questions about usual eating behaviour. Three group means are shown without normality categories or diagnosis. |
 | `phq-9` | [Patient Health Questionnaire-9 (PHQ-9 Depression)](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/en/calculators/phq-9.md) | Depressive symptom severity over the last 2 weeks: 9 frequency responses scored 0–3; total 0–27. |
 | `gad-7` | [Generalized Anxiety Disorder 7-Item Scale (GAD-7)](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/en/calculators/gad-7.md) | Anxiety symptom severity over the last 2 weeks: 7 frequency responses scored 0–3; total 0–21. |
+| `iq-test` | [IQ test](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/en/calculators/iq-test.md) | 21–22 matrix tasks, nine forms and a numerical IQ estimate. Free, without registration, with sources and an explanation. |
 | `pss-10` | [Perceived Stress Scale (PSS-10)](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/en/calculators/pss-10.md) | Perceived stress over the last month, assessed using the 10 PSS-10 items. |
 | `isi` | [Insomnia Severity Index (ISI)](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/en/calculators/isi.md) | Sleep assessment over the last 2 weeks: 7 items with distinct 0–4 scales; total 0–28. Satisfaction, noticeability, worry and impact on daily life have their own responses. |
 | `scoff` | [SCOFF Eating Disorder Screening Questionnaire](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/en/calculators/scoff.md) | An internationally recognized 5-question clinical screening tool designed to identify the risk of eating disorders (anorexia nervosa and bulimia nervosa). |
@@ -202,7 +203,7 @@ The primary npm package is `@nutrifit/widgets`. GitHub Packages also provides `@
 
 ## Local playground
 
-Preview all 49 calculators with a fully translated interface in six languages, light/dark themes and copyable React, JavaScript and iframe examples.
+Preview all 50 calculators with a fully translated interface in six languages, light/dark themes and copyable React, JavaScript and iframe examples.
 
 Run from a clone of this repository:
 

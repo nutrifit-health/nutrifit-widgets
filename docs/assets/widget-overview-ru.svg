@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" lang="ru" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
   <title id="title">Встраиваемые виджеты NutriFit</title>
-  <desc id="desc">49 калькуляторов питания, фитнеса, лабораторных показателей и опросников. Встраивание через React, JavaScript или iframe. Шесть языков, светлая и тёмная темы, настройка цветов и отчёты PDF.</desc>
+  <desc id="desc">50 калькуляторов питания, фитнеса, лабораторных показателей и опросников. Встраивание через React, JavaScript или iframe. Шесть языков, светлая и тёмная темы, настройка цветов и отчёты PDF.</desc>
   <rect width="1000" height="280" rx="24" fill="#f3f7f4"/>
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="36" y="47" font-size="25" font-weight="700" fill="#16382b">49 калькуляторов для вашего сайта.</text>
+    <text x="36" y="47" font-size="25" font-weight="700" fill="#16382b">50 калькуляторов для вашего сайта.</text>
     <text x="36" y="75" font-size="15" fill="#4c6558">React · JavaScript · iframe</text>
     <rect x="36" y="98" width="294" height="108" rx="16" fill="#ffffff" stroke="#d6e3d9"/>
     <rect x="353" y="98" width="294" height="108" rx="16" fill="#ffffff" stroke="#d6e3d9"/>

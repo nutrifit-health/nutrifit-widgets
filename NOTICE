@@ -5,3 +5,4 @@ NutriFit names and logos are trademarks and brand assets of NUTRIFIT LLC.
 The MIT License does not grant trademark rights. The included logos may be
 displayed for attribution of NutriFit widgets and integrations. Their inclusion
 does not imply endorsement of a third-party website or product by NUTRIFIT LLC.
+The iq-test iframe adapter loads the separately hosted Open Matrices Item Bank test. OMIB materials by Koch, Spinath, Greiff and Becker (2022) are GPLv3 and are not bundled into this MIT adapter. The host provides source materials, license notices and attribution. The EAP scoring reference is IQ Exact (MIT); the numerical result is an approximate matrix reasoning index on the OMIB calibration scale, not a clinical certification.

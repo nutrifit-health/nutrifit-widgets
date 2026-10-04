@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" lang="es" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
   <title id="title">Widgets integrables de NutriFit</title>
-  <desc id="desc">49 calculadoras de nutrición, fitness, valores de laboratorio y cuestionarios. Integración con React, JavaScript o iframe. Seis idiomas, temas claros y oscuros, colores personalizables e informes PDF.</desc>
+  <desc id="desc">50 calculadoras de nutrición, fitness, valores de laboratorio y cuestionarios. Integración con React, JavaScript o iframe. Seis idiomas, temas claros y oscuros, colores personalizables e informes PDF.</desc>
   <rect width="1000" height="280" rx="24" fill="#f3f7f4"/>
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="36" y="47" font-size="25" font-weight="700" fill="#16382b">49 calculadoras para tu sitio web.</text>
+    <text x="36" y="47" font-size="25" font-weight="700" fill="#16382b">50 calculadoras para tu sitio web.</text>
     <text x="36" y="75" font-size="15" fill="#4c6558">React · JavaScript · iframe</text>
     <rect x="36" y="98" width="294" height="108" rx="16" fill="#ffffff" stroke="#d6e3d9"/>
     <rect x="353" y="98" width="294" height="108" rx="16" fill="#ffffff" stroke="#d6e3d9"/>

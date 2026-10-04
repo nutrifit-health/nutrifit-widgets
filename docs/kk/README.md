@@ -4,9 +4,9 @@
 
 [![npm](https://img.shields.io/npm/v/@nutrifit/widgets)](https://www.npmjs.com/package/@nutrifit/widgets) [![GitHub Release](https://img.shields.io/github/v/release/nutrifit-health/nutrifit-widgets)](https://github.com/nutrifit-health/nutrifit-widgets/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/LICENSE)
 
-React компоненті, JavaScript немесе iframe арқылы тамақтану, фитнес, зертханалық көрсеткіштер және өмір салты бойынша 49 калькуляторды сайтыңызға енгізіңіз. TDEE мен калория нормасынан, БЖК, су нормасы, дене құрамы немесе тағамның қоректік құндылығынан бастаңыз.
+React компоненті, JavaScript немесе iframe арқылы тамақтану, фитнес, зертханалық көрсеткіштер және өмір салты бойынша 50 калькуляторды сайтыңызға енгізіңіз. TDEE мен калория нормасынан, БЖК, су нормасы, дене құрамы немесе тағамның қоректік құндылығынан бастаңыз.
 
-**[Виджеттерді қолданып көру](https://nutrifit.health/embed/calculators/tdee?lang=kk&theme=auto)** · [БЖК](https://nutrifit.health/embed/calculators/macros?lang=kk&theme=auto) · [Су нормасы](https://nutrifit.health/embed/calculators/water?lang=kk&theme=auto) · [Барлық 49 калькулятор](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/kk/CALCULATORS.md) · [Безендіру](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/kk/APPEARANCE.md)
+**[Виджеттерді қолданып көру](https://nutrifit.health/embed/calculators/tdee?lang=kk&theme=auto)** · [БЖК](https://nutrifit.health/embed/calculators/macros?lang=kk&theme=auto) · [Су нормасы](https://nutrifit.health/embed/calculators/water?lang=kk&theme=auto) · [Барлық 50 калькулятор](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/kk/CALCULATORS.md) · [Безендіру](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/kk/APPEARANCE.md)
 
 ![Калькуляторлар, енгізу тәсілдері және мүмкіндіктерге шолу](https://raw.githubusercontent.com/nutrifit-health/nutrifit-widgets/main/docs/assets/widget-overview-kk.svg)
 
@@ -131,6 +131,7 @@ ID, тіл және тақырыпты таңдап, көрсетілген өл
 | `debq` | [Тамақтану мінез-құлқы: өзгертілген DEBQ бейімдеуі](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/kk/calculators/debq.md) | Әдеттегі тамақтану мінез-құлқы туралы 33 сұрақ. Үш топтың орташа жауаптары көрсетіледі; норма санаты мен диагноз берілмейді. |
 | `phq-9` | [Пациент денсаулығы сауалнамасы PHQ-9 (Депрессия)](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/kk/calculators/phq-9.md) | Соңғы 2 аптадағы депрессиялық симптомдардың айқындылығы: жиілік бойынша 0–3 балдық 9 жауап; қосынды 0–27. |
 | `gad-7` | [Генерализацияланған мазасыздық шкаласы GAD-7](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/kk/calculators/gad-7.md) | Соңғы 2 аптадағы мазасыздық симптомдарының айқындылығы: жиілік бойынша 0–3 балдық 7 жауап; қосынды 0–21. |
+| `iq-test` | [IQ тесті](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/kk/calculators/iq-test.md) | 21–22 матрицалық тапсырма, тоғыз нұсқа және IQ сандық бағасы. Тегін, тіркелусіз, дереккөздер мен түсіндірмесі бар. |
 | `pss-10` | [Қабылданған стресс шкаласы PSS-10](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/kk/calculators/pss-10.md) | Соңғы айдағы қабылданатын стрессті PSS-10 шкаласының 10 тармағы арқылы бағалау. |
 | `isi` | [ISI ұйқысыздық индексі](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/kk/calculators/isi.md) | Соңғы 2 аптадағы ұйқыны бағалау: 0–4 аралығындағы әртүрлі шкалалары бар 7 тармақ; қосынды 0–28. Қанағаттану, мәселенің байқалуы, алаңдау және күнделікті өмірге әсер үшін жауаптар бөлек. |
 | `scoff` | [SCOFF тамақтану бұзылыстарының скринингі](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/kk/calculators/scoff.md) | Тамақтану мінез-құлқының бұзылыстары (анорексия және булимия) қаупін бастапқы анықтауға арналған әлемде танылған 5 сұрақтық клиникалық құрал. |
@@ -202,7 +203,7 @@ Copyright (c) 2026 **NUTRIFIT LLC**. Адаптерлер мен нативті 
 
 ## Жергілікті демонстрация
 
-Барлық 49 калькуляторды қараңыз: интерфейс толықтай алты тілге аударылған, ашық және қараңғы тақырыптар, көшіруге дайын React, JavaScript және iframe мысалдары бар.
+Барлық 50 калькуляторды қараңыз: интерфейс толықтай алты тілге аударылған, ашық және қараңғы тақырыптар, көшіруге дайын React, JavaScript және iframe мысалдары бар.
 
 Клондалған репозиторийде орындаңыз:
 

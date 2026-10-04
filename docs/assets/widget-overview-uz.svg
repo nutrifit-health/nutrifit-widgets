@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" lang="uz" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
   <title id="title">NutriFit joylashtiriladigan vidjetlari</title>
-  <desc id="desc">Ovqatlanish, fitnes, laboratoriya ko‘rsatkichlari va so‘rovnomalar uchun 49 kalkulyator. React, JavaScript yoki iframe orqali joylashtirish. Olti til, yorug‘ va qorong‘i mavzular, ranglarni sozlash va PDF hisobotlari.</desc>
+  <desc id="desc">Ovqatlanish, fitnes, laboratoriya ko‘rsatkichlari va so‘rovnomalar uchun 50 kalkulyator. React, JavaScript yoki iframe orqali joylashtirish. Olti til, yorug‘ va qorong‘i mavzular, ranglarni sozlash va PDF hisobotlari.</desc>
   <rect width="1000" height="280" rx="24" fill="#f3f7f4"/>
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="36" y="47" font-size="25" font-weight="700" fill="#16382b">Saytingiz uchun 49 kalkulyator.</text>
+    <text x="36" y="47" font-size="25" font-weight="700" fill="#16382b">Saytingiz uchun 50 kalkulyator.</text>
     <text x="36" y="75" font-size="15" fill="#4c6558">React · JavaScript · iframe</text>
     <rect x="36" y="98" width="294" height="108" rx="16" fill="#ffffff" stroke="#d6e3d9"/>
     <rect x="353" y="98" width="294" height="108" rx="16" fill="#ffffff" stroke="#d6e3d9"/>

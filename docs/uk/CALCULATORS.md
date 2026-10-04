@@ -53,3 +53,5 @@
 - [Шкала інтуїтивного харчування IES-2](calculators/ies-2.md)
 - [Єльська шкала харчової залежності mYFAS 2.0](calculators/yfas.md)
 - [Самооцінка харчової поведінки](calculators/eating-behavior-wizard.md)
+
+- [Тест на IQ](calculators/iq-test.md)

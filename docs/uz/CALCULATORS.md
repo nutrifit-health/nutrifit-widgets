@@ -53,3 +53,5 @@
 - [Intuitiv ovqatlanish shkalasi IES-2](calculators/ies-2.md)
 - [mYFAS 2.0 oziq-ovqatga qaramlik Yale shkalasi](calculators/yfas.md)
 - [Ovqatlanish xulqini o‘zini baholash](calculators/eating-behavior-wizard.md)
+
+- [IQ testi](calculators/iq-test.md)

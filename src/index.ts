@@ -1,5 +1,7 @@
 export { WidgetFrame } from './react/WidgetFrame.js';
 export { CalculatorFrame } from './widgets/CalculatorFrame.js';
+export { IqTestFrame } from './widgets/iq/IqTestFrame.js';
+export type { IqTestFrameProps } from './react/types.js';
 export type { CalculatorFrameProps, CalculatorId } from './react/types.js';
 export { NutritionCalculatorFrame } from './widgets/nutrition/NutritionCalculatorFrame.js';
 export type { WidgetFrameProps, NutritionCalculatorFrameProps } from './react/types.js';

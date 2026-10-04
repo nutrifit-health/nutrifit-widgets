@@ -4,9 +4,9 @@
 
 [![npm](https://img.shields.io/npm/v/@nutrifit/widgets)](https://www.npmjs.com/package/@nutrifit/widgets) [![GitHub Release](https://img.shields.io/github/v/release/nutrifit-health/nutrifit-widgets)](https://github.com/nutrifit-health/nutrifit-widgets/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/LICENSE)
 
-Вбудуйте 49 калькуляторів харчування, фітнесу, лабораторних показників і способу життя через React-компонент, JavaScript або iframe. Почніть із TDEE та норми калорій, БЖВ, норми води, складу тіла або поживної цінності страви.
+Вбудуйте 50 калькуляторів харчування, фітнесу, лабораторних показників і способу життя через React-компонент, JavaScript або iframe. Почніть із TDEE та норми калорій, БЖВ, норми води, складу тіла або поживної цінності страви.
 
-**[Спробувати віджети](https://nutrifit.health/embed/calculators/tdee?lang=uk&theme=auto)** · [БЖВ](https://nutrifit.health/embed/calculators/macros?lang=uk&theme=auto) · [Норма води](https://nutrifit.health/embed/calculators/water?lang=uk&theme=auto) · [Усі 49 калькуляторів](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uk/CALCULATORS.md) · [Оформлення](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uk/APPEARANCE.md)
+**[Спробувати віджети](https://nutrifit.health/embed/calculators/tdee?lang=uk&theme=auto)** · [БЖВ](https://nutrifit.health/embed/calculators/macros?lang=uk&theme=auto) · [Норма води](https://nutrifit.health/embed/calculators/water?lang=uk&theme=auto) · [Усі 50 калькуляторів](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uk/CALCULATORS.md) · [Оформлення](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uk/APPEARANCE.md)
 
 ![Огляд калькуляторів, способів вбудовування та можливостей](https://raw.githubusercontent.com/nutrifit-health/nutrifit-widgets/main/docs/assets/widget-overview-uk.svg)
 
@@ -131,6 +131,7 @@ const handle = mountWidget(document.getElementById('calculator'), {
 | `debq` | [Харчова поведінка: змінена адаптація DEBQ](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uk/calculators/debq.md) | 33 питання про звичну харчову поведінку. Показано середні відповідей у трьох групах, без категорій норми та діагнозу. |
 | `phq-9` | [Опитувальник здоров'я пацієнта PHQ-9 (Депресія)](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uk/calculators/phq-9.md) | Вираженість депресивних симптомів за останні 2 тижні: 9 частотних відповідей від 0 до 3; сума 0–27. |
 | `gad-7` | [Шкала генералізованої тривоги GAD-7](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uk/calculators/gad-7.md) | Вираженість симптомів тривоги за останні 2 тижні: 7 частотних відповідей від 0 до 3; сума 0–21. |
+| `iq-test` | [Тест на IQ](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uk/calculators/iq-test.md) | 21–22 матричні завдання, дев’ять варіантів і числова оцінка IQ. Безкоштовно, без реєстрації, із джерелами та поясненням. |
 | `pss-10` | [Шкала сприйманого стресу PSS-10](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uk/calculators/pss-10.md) | Оцінка сприйманого стресу за останній місяць за 10 пунктами PSS-10. |
 | `isi` | [Індекс тяжкості безсоння ISI](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uk/calculators/isi.md) | Оцінка сну за останні 2 тижні: 7 пунктів із різними шкалами від 0 до 4; сума 0–28. Задоволеність, помітність проблем, занепокоєння та вплив на життя мають власні відповіді. |
 | `scoff` | [Скринінг порушень харчової поведінки SCOFF](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uk/calculators/scoff.md) | Всесвітньо визнаний скринінговий тест із 5 простих запитань для виявлення ризику розладів харчової поведінки (анорексії та булімії). |
@@ -202,7 +203,7 @@ Copyright (c) 2026 **NUTRIFIT LLC**. Код адаптерів і нативно
 
 ## Локальна демонстрація
 
-Перегляньте всі 49 калькуляторів: увесь інтерфейс перекладено шістьма мовами, доступні світла й темна теми та готові приклади React, JavaScript і iframe.
+Перегляньте всі 50 калькуляторів: увесь інтерфейс перекладено шістьма мовами, доступні світла й темна теми та готові приклади React, JavaScript і iframe.
 
 У клонованому репозиторії виконайте:
 

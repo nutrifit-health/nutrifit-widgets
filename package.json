@@ -1,7 +1,7 @@
 {
   "name": "@nutrifit/widgets",
-  "version": "1.0.5",
-  "description": "49 embeddable nutrition and fitness calculators: TDEE, calories, macros, water intake, body fat, laboratory values and questionnaires. React components, JavaScript widgets and iframe embeds in six languages.",
+  "version": "1.1.0",
+  "description": "50 embeddable nutrition, fitness and psychology widgets, including an OMIB IQ test with PDF answer review. React components, JavaScript widgets and iframe embeds in six languages.",
   "author": {
     "name": "NUTRIFIT LLC",
     "url": "https://nutrifit.company"
@@ -88,7 +88,11 @@
     "body-fat-calculator",
     "dish-nutrition",
     "laboratory-calculator",
-    "questionnaires"
+    "questionnaires",
+    "iq-test",
+    "iq",
+    "omib",
+    "matrix-reasoning"
   ],
   "files": [
     "src",

@@ -4,9 +4,9 @@
 
 [![npm](https://img.shields.io/npm/v/@nutrifit/widgets)](https://www.npmjs.com/package/@nutrifit/widgets) [![GitHub Release](https://img.shields.io/github/v/release/nutrifit-health/nutrifit-widgets)](https://github.com/nutrifit-health/nutrifit-widgets/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/LICENSE)
 
-Integra 49 calculadoras de nutrición, fitness, valores de laboratorio y estilo de vida con componentes React, JavaScript o un iframe. Empieza con TDEE y calorías, macronutrientes, agua diaria, composición corporal o nutrición de platos.
+Integra 50 calculadoras de nutrición, fitness, valores de laboratorio y estilo de vida con componentes React, JavaScript o un iframe. Empieza con TDEE y calorías, macronutrientes, agua diaria, composición corporal o nutrición de platos.
 
-**[Probar los widgets](https://nutrifit.health/embed/calculators/tdee?lang=es&theme=auto)** · [Macronutrientes](https://nutrifit.health/embed/calculators/macros?lang=es&theme=auto) · [Agua diaria](https://nutrifit.health/embed/calculators/water?lang=es&theme=auto) · [Las 49 calculadoras](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/es/CALCULATORS.md) · [Diseño](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/es/APPEARANCE.md)
+**[Probar los widgets](https://nutrifit.health/embed/calculators/tdee?lang=es&theme=auto)** · [Macronutrientes](https://nutrifit.health/embed/calculators/macros?lang=es&theme=auto) · [Agua diaria](https://nutrifit.health/embed/calculators/water?lang=es&theme=auto) · [Las 50 calculadoras](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/es/CALCULATORS.md) · [Diseño](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/es/APPEARANCE.md)
 
 ![Resumen de calculadoras, opciones de integración y funciones](https://raw.githubusercontent.com/nutrifit-health/nutrifit-widgets/main/docs/assets/widget-overview-es.svg)
 
@@ -131,6 +131,7 @@ Los widgets gratuitos pueden solicitar el PDF de marca generado por el servidor 
 | `debq` | [Conducta alimentaria: adaptación modificada de DEBQ](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/es/calculators/debq.md) | 33 preguntas sobre la conducta alimentaria habitual. Se muestran tres medias de respuestas, sin categorías de normalidad ni diagnóstico. |
 | `phq-9` | [Cuestionario de Salud del Paciente PHQ-9 (Depresión)](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/es/calculators/phq-9.md) | Intensidad de síntomas depresivos durante las últimas 2 semanas: 9 respuestas de frecuencia de 0 a 3; total de 0 a 27. |
 | `gad-7` | [Escala del Trastorno de Ansiedad Generalizada GAD-7](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/es/calculators/gad-7.md) | Intensidad de síntomas de ansiedad durante las últimas 2 semanas: 7 respuestas de frecuencia de 0 a 3; total de 0 a 21. |
+| `iq-test` | [Test de IQ](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/es/calculators/iq-test.md) | 21–22 ejercicios de matrices, nueve versiones y una estimación numérica del IQ. Gratis y sin registro, con fuentes y explicación. |
 | `pss-10` | [Escala de Estrés Percibido (PSS-10)](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/es/calculators/pss-10.md) | Estrés percibido durante el último mes, evaluado con los 10 ítems de PSS-10. |
 | `isi` | [Índice de Gravedad del Insomnio (ISI)](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/es/calculators/isi.md) | Evaluación del sueño durante las últimas 2 semanas: 7 ítems con escalas distintas de 0 a 4; total de 0 a 28. Satisfacción, visibilidad de problemas, preocupación e impacto diario tienen respuestas propias. |
 | `scoff` | [Cuestionario de Cribado de TCA SCOFF](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/es/calculators/scoff.md) | Herramienta clínica de 5 preguntas breves reconocida internacionalmente para detectar el riesgo de padecer anorexia o bulimia nerviosa. |
@@ -202,7 +203,7 @@ El paquete npm principal es `@nutrifit/widgets`. GitHub Packages ofrece también
 
 ## Demostración local
 
-Explora las 49 calculadoras con una interfaz traducida a seis idiomas, temas claro y oscuro y ejemplos de React, JavaScript e iframe listos para copiar.
+Explora las 50 calculadoras con una interfaz traducida a seis idiomas, temas claro y oscuro y ejemplos de React, JavaScript e iframe listos para copiar.
 
 Desde un clon del repositorio, ejecuta:
 

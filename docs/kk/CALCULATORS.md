@@ -53,3 +53,5 @@
 - [IES-2 интуитивті тамақтану шкаласы](calculators/ies-2.md)
 - [Йель тағамдық тәуелділік шкаласы mYFAS 2.0](calculators/yfas.md)
 - [Тамақтану мінез-құлқын өзіндік бағалау](calculators/eating-behavior-wizard.md)
+
+- [IQ тесті](calculators/iq-test.md)

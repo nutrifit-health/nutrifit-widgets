@@ -53,3 +53,5 @@
 - [Intuitive Eating Scale-2 (IES-2)](calculators/ies-2.md)
 - [Yale Food Addiction Scale mYFAS 2.0](calculators/yfas.md)
 - [Eating behaviour self-assessment](calculators/eating-behavior-wizard.md)
+
+- [IQ test](calculators/iq-test.md)

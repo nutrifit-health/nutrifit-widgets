@@ -4,9 +4,9 @@
 
 [![npm](https://img.shields.io/npm/v/@nutrifit/widgets)](https://www.npmjs.com/package/@nutrifit/widgets) [![GitHub Release](https://img.shields.io/github/v/release/nutrifit-health/nutrifit-widgets)](https://github.com/nutrifit-health/nutrifit-widgets/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/LICENSE)
 
-React komponenti, JavaScript yoki iframe orqali oziqlanish, fitnes, laboratoriya ko‘rsatkichlari va turmush tarzi bo‘yicha 49 kalkulyatorni saytingizga joylashtiring. TDEE va kaloriya me’yori, BYU, suv me’yori, tana tarkibi yoki taomning oziq qiymatidan boshlang.
+React komponenti, JavaScript yoki iframe orqali oziqlanish, fitnes, laboratoriya ko‘rsatkichlari va turmush tarzi bo‘yicha 50 kalkulyatorni saytingizga joylashtiring. TDEE va kaloriya me’yori, BYU, suv me’yori, tana tarkibi yoki taomning oziq qiymatidan boshlang.
 
-**[Vidjetlarni sinab ko‘rish](https://nutrifit.health/embed/calculators/tdee?lang=uz&theme=auto)** · [BYU](https://nutrifit.health/embed/calculators/macros?lang=uz&theme=auto) · [Suv me’yori](https://nutrifit.health/embed/calculators/water?lang=uz&theme=auto) · [Barcha 49 kalkulyator](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uz/CALCULATORS.md) · [Ko‘rinish](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uz/APPEARANCE.md)
+**[Vidjetlarni sinab ko‘rish](https://nutrifit.health/embed/calculators/tdee?lang=uz&theme=auto)** · [BYU](https://nutrifit.health/embed/calculators/macros?lang=uz&theme=auto) · [Suv me’yori](https://nutrifit.health/embed/calculators/water?lang=uz&theme=auto) · [Barcha 50 kalkulyator](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uz/CALCULATORS.md) · [Ko‘rinish](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uz/APPEARANCE.md)
 
 ![Kalkulyatorlar, joylashtirish usullari va imkoniyatlar sharhi](https://raw.githubusercontent.com/nutrifit-health/nutrifit-widgets/main/docs/assets/widget-overview-uz.svg)
 
@@ -131,6 +131,7 @@ Bepul vidjetlar mavjud brendli server PDF-ini so‘rashi mumkin. Bu ko‘rsatilg
 | `debq` | [Ovqatlanish xulqi: o‘zgartirilgan DEBQ moslamasi](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uz/calculators/debq.md) | Odatdagi ovqatlanish xulqi haqida 33 savol. Uch guruh javoblarining o‘rtachalari ko‘rsatiladi; me’yor toifasi va tashxis yo‘q. |
 | `phq-9` | [Bemor salomatligi so‘rovnomasi PHQ-9 (Depressiya)](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uz/calculators/phq-9.md) | Oxirgi 2 haftadagi depressiv alomatlarning ifodalanishi: chastota bo‘yicha 0–3 ballik 9 javob; yig‘indi 0–27. |
 | `gad-7` | [Umumiy xavotir shkalasi GAD-7](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uz/calculators/gad-7.md) | Oxirgi 2 haftadagi xavotir alomatlarining ifodalanishi: chastota bo‘yicha 0–3 ballik 7 javob; yig‘indi 0–21. |
+| `iq-test` | [IQ testi](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uz/calculators/iq-test.md) | 21–22 matritsali topshiriq, to‘qqiz variant va IQning sonli bahosi. Bepul, ro‘yxatdan o‘tishsiz, manbalar va tushuntirish bilan. |
 | `pss-10` | [Qabul qilingan stress shkalasi PSS-10](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uz/calculators/pss-10.md) | Oxirgi oydagi sezilgan stressni PSS-10 ning 10 bandi orqali baholash. |
 | `isi` | [Uyqusizlik og‘irligi indeksi ISI](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uz/calculators/isi.md) | Oxirgi 2 haftadagi uyquni baholash: 0–4 oralig‘idagi turli shkalali 7 band; yig‘indi 0–28. Qoniqish, muammoning boshqalarga bilinishi, tashvish va kundalik hayotga ta’sir uchun javoblar alohida. |
 | `scoff` | [Ovqatlanish xulq-atvori buzilishlari skriningi SCOFF](https://github.com/nutrifit-health/nutrifit-widgets/blob/main/docs/uz/calculators/scoff.md) | Anoreksiya va bulimiya kabi ovqatlanish buzilishlari xavfini birlamchi aniqlash uchun dunyoda eʼtirof etilgan 5 savolli klinik skrining. |
@@ -202,7 +203,7 @@ Asosiy npm paketi — `@nutrifit/widgets`. GitHub Packages repozitoriyga bog‘l
 
 ## Mahalliy namoyish
 
-Barcha 49 kalkulyatorni ko‘ring: interfeys to‘liq olti tilga tarjima qilingan, yorug‘ va qorong‘i mavzular hamda nusxalash uchun tayyor React, JavaScript va iframe misollari mavjud.
+Barcha 50 kalkulyatorni ko‘ring: interfeys to‘liq olti tilga tarjima qilingan, yorug‘ va qorong‘i mavzular hamda nusxalash uchun tayyor React, JavaScript va iframe misollari mavjud.
 
 Klonlangan repozitoriyda bajaring:
 

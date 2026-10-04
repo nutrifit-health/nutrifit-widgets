@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.0
+
+- Add the free OMIB matrix IQ test to React, JavaScript and iframe adapters, including the named `IqTestFrame` component.
+- Provide numerical IQ estimates, uncertainty intervals, nine original forms and a PDF report reviewing every saved answer against the original key on the updated host.
+- Improve the IQ page layout and spacing, with device-specific test, result and answer-review layouts.
+- Document the test, its calibration limits, optional report transport and hosting deployment requirements in all six languages.
+- Include the calculator wording and native nutrition corrections prepared for 1.0.5.
+
 ## 1.0.5
 
 - Align all 48 hosted calculators and questionnaire documentation with the source and wording audit in six languages.

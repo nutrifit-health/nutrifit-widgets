@@ -26,7 +26,7 @@ The browser language is selected initially. Choose another language in the heade
 
 ## Connect to NutriFit
 
-On localhost the default host is `http://localhost:5100`. Start your NutriFit frontend separately on that port, or open Connection settings and enter an available NutriFit origin. Outside localhost, the default is `https://nutrifit.health`. The origin must be HTTP(S), without a path, credentials or query.
+The default host is `https://nutrifit.health`, including when you open the playground on localhost. For local development, start your NutriFit frontend separately on port 5100, open Connection settings, select `http://localhost:5100` from the suggested addresses and click Connect. You can also enter another available NutriFit origin. The selected origin applies to the preview and generated React, JavaScript and iframe examples. The origin must be HTTP(S), without a path, credentials or query.
 
 The host must serve `/embed/calculators/{id}`, `/embed/nutrition-calculator`, and the public JavaScript modules under `/widgets/v1/core/`. Food search, dish calculation and PDF require the corresponding backend. This example uses real hosted interfaces; it does not simulate responses or copy calculation formulas. Availability of production hosting depends on deployment of the NutriFit frontend and backend. New appearance options require an updated host and adapters; the playground does not publish or deploy them.
 

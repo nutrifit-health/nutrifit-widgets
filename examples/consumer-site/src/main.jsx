@@ -28,8 +28,7 @@ class DemoErrorBoundary extends React.Component {
 }
 
 function App() {
-  const initialHost = window.location.hostname === '127.0.0.1' || window.location.hostname === 'localhost'
-    ? 'http://localhost:5100' : 'https://nutrifit.health';
+  const initialHost = 'https://nutrifit.health';
   const [hostInput, setHostInput] = useState(initialHost);
   const [host, setHost] = useState(initialHost);
   const [invalidHost, setInvalidHost] = useState(false);
@@ -113,7 +112,11 @@ function App() {
     <details className="host-settings">
       <summary>{t.hostSettings}</summary>
       <form className="host-form" onSubmit={configure}>
-        <label>{t.host}<input type="url" value={hostInput} onChange={event => setHostInput(event.target.value)} required aria-invalid={invalidHost} aria-describedby="host-hint" /></label>
+        <label>{t.host}<input type="url" list="host-origins" value={hostInput} onChange={event => setHostInput(event.target.value)} required aria-invalid={invalidHost} aria-describedby="host-hint" /></label>
+        <datalist id="host-origins">
+          <option value="https://nutrifit.health" />
+          <option value="http://localhost:5100" />
+        </datalist>
         <button type="submit">{t.connect}</button>
       </form>
       <p id="host-hint">{t.hostHint}</p>

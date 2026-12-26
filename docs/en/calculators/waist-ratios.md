@@ -11,14 +11,14 @@ WHR = waist / hips; WHtR = waist / height. Measure waist midway between the lowe
 ### Usage
 
 1. Enter the starting values: WHR = waist / hips; WHtR = waist / height. Measure waist midway between the lowest rib and top of the pelvis after a natural exhalation, and hips at the widest point. VAI additionally uses weight, triglycerides and HDL in mmol/L following Amato (2010).
-2. Adjust the parameters: WHtR = Waist / Height; WHR = Waist / Hip; VAI (Men) = (Waist/(39.68+1.88×BMI)) × (TG/1.03) × (1.31/HDL); VAI (Women) = (Waist/(35.58+1.89×BMI)) × (TG/0.81) × (1.52/HDL).
+2. Adjust the parameters: WHtR = Waist / Height; WHR = Waist / Hip; VAI (Men) = (Waist/(39.68+1.88×BMI)) × (TG/1.03) × (1.31/HDL); VAI (Women) = (Waist/(36.58+1.89×BMI)) × (TG/0.81) × (1.52/HDL).
 3. Read the result: No index directly measures visceral fat. Low WHtR does not establish underweight; universal WHR and VAI categories are not assigned. NICE WHtR recommendations apply to adults with BMI < 35.
 
 ### Method and formula
 
 WHR = waist / hips; WHtR = waist / height. Measure waist midway between the lowest rib and top of the pelvis after a natural exhalation, and hips at the widest point. VAI additionally uses weight, triglycerides and HDL in mmol/L following Amato (2010).
 
-WHtR = Waist / Height; WHR = Waist / Hip; VAI (Men) = (Waist/(39.68+1.88×BMI)) × (TG/1.03) × (1.31/HDL); VAI (Women) = (Waist/(35.58+1.89×BMI)) × (TG/0.81) × (1.52/HDL).
+WHtR = Waist / Height; WHR = Waist / Hip; VAI (Men) = (Waist/(39.68+1.88×BMI)) × (TG/1.03) × (1.31/HDL); VAI (Women) = (Waist/(36.58+1.89×BMI)) × (TG/0.81) × (1.52/HDL).
 
 ### Limitations
 

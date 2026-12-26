@@ -12,7 +12,7 @@ CKD-EPI 2021 bo‘yicha hisobiy KFT (kreatinin, ixtiyoriy sistatin C), Kokroft �
 
 1. Boshlang‘ich ma’lumotlarni kiriting: Koptokcha filtratsiya tezligi — buyrak funksiyasining asosiy ko‘rsatkichi. CKD-EPI 2021 tenglamasi (Inker et al., NEJM) uni zardob kreatinini, yosh va jins bo‘yicha amaliyotdan chiqarilgan irqiy koeffitsientsiz chiqaradi. Sistatin C mavjud bo‘lganda CKD-EPI 2021 cr-cys birlashgan tenglamasi qo‘llaniladi — u nostandart mushak massasi bo‘lgan odamlarda (sportchilar, sarkopeniya, amputatsiyalar, veganlar) aniqroq. Qo‘shimcha kalkulyator dori dozalash uchun hozirgacha qo‘llaniladigan Kokroft — Golt bo‘yicha kreatinin klirensini va KDIGO bo‘yicha G1–G5 SBK bosqichini ko‘rsatadi.
 2. Parametrlarni aniqlashtiring: eGFRcr = 142 × min(Scr/κ, 1)^α × max(Scr/κ, 1)^−1,200 × 0,9938^Yosh × 1,012 [ayol]
-κ = 0,7 (ayol) / 0,9 (erkak);  α = −0,241 (ayol) / −0,302 (erkak);  Scr — kreatinin, mg/dl (= mkmol/l / 88,4)
+κ = 0,7 (ayol) / 0,9 (erkak);  α = −0,241 (ayol) / −0,302 (erkak) [eGFRcr], −0,219 (ayol) / −0,144 (erkak) [eGFRcr-cys];  Scr — kreatinin, mg/dl (= mkmol/l / 88,4)
 eGFRcr-cys = 135 × min(Scr/κ,1)^α × max(Scr/κ,1)^−0,544 × min(Scys/0,8,1)^−0,323 × max(Scys/0,8,1)^−0,778 × 0,9961^Yosh × 0,963 [ayol]
 Kokroft — Golt (ml/min) = (140 − Yosh) × Vazn (kg) × 0,85 [ayol] / (72 × Scr, mg/dl)
 3. Natijani o‘qing: CKD-EPI 2021 filtratsiyani; Cockcroft–Gault tana yuzasiga indekslanmagan kreatinin klirensini mL/min da baholaydi. Surunkali buyrak kasalligi kamida uch oy davom etgan o‘zgarishlarni talab qiladi; bitta qiymat dializ zaruratini belgilamaydi.
@@ -22,7 +22,7 @@ Kokroft — Golt (ml/min) = (140 − Yosh) × Vazn (kg) × 0,85 [ayol] / (72 × 
 Koptokcha filtratsiya tezligi — buyrak funksiyasining asosiy ko‘rsatkichi. CKD-EPI 2021 tenglamasi (Inker et al., NEJM) uni zardob kreatinini, yosh va jins bo‘yicha amaliyotdan chiqarilgan irqiy koeffitsientsiz chiqaradi. Sistatin C mavjud bo‘lganda CKD-EPI 2021 cr-cys birlashgan tenglamasi qo‘llaniladi — u nostandart mushak massasi bo‘lgan odamlarda (sportchilar, sarkopeniya, amputatsiyalar, veganlar) aniqroq. Qo‘shimcha kalkulyator dori dozalash uchun hozirgacha qo‘llaniladigan Kokroft — Golt bo‘yicha kreatinin klirensini va KDIGO bo‘yicha G1–G5 SBK bosqichini ko‘rsatadi.
 
 eGFRcr = 142 × min(Scr/κ, 1)^α × max(Scr/κ, 1)^−1,200 × 0,9938^Yosh × 1,012 [ayol]
-κ = 0,7 (ayol) / 0,9 (erkak);  α = −0,241 (ayol) / −0,302 (erkak);  Scr — kreatinin, mg/dl (= mkmol/l / 88,4)
+κ = 0,7 (ayol) / 0,9 (erkak);  α = −0,241 (ayol) / −0,302 (erkak) [eGFRcr], −0,219 (ayol) / −0,144 (erkak) [eGFRcr-cys];  Scr — kreatinin, mg/dl (= mkmol/l / 88,4)
 eGFRcr-cys = 135 × min(Scr/κ,1)^α × max(Scr/κ,1)^−0,544 × min(Scys/0,8,1)^−0,323 × max(Scys/0,8,1)^−0,778 × 0,9961^Yosh × 0,963 [ayol]
 Kokroft — Golt (ml/min) = (140 − Yosh) × Vazn (kg) × 0,85 [ayol] / (72 × Scr, mg/dl)
 

@@ -11,14 +11,14 @@ WHR = cintura / cadera; WHtR = cintura / altura. Mida cintura entre la última c
 ### Uso
 
 1. Introduzca los datos iniciales: WHR = cintura / cadera; WHtR = cintura / altura. Mida cintura entre la última costilla y la parte superior de la pelvis tras una espiración natural, y cadera en su parte más ancha. VAI añade peso, triglicéridos y HDL en mmol/L según Amato (2010).
-2. Ajuste los parámetros: WHtR = Cintura / Altura; WHR = Cintura / Cadera; VAI (Hombres) = (Cintura/(39,68+1,88×IMC)) × (TG/1,03) × (1,31/HDL); VAI (Mujeres) = (Cintura/(35,58+1,89×IMC)) × (TG/0,81) × (1,52/HDL).
+2. Ajuste los parámetros: WHtR = Cintura / Altura; WHR = Cintura / Cadera; VAI (Hombres) = (Cintura/(39,68+1,88×IMC)) × (TG/1,03) × (1,31/HDL); VAI (Mujeres) = (Cintura/(36,58+1,89×IMC)) × (TG/0,81) × (1,52/HDL).
 3. Lea el resultado: No miden directamente grasa visceral. Un WHtR bajo no establece bajo peso; no se asignan categorías universales de WHR o VAI. Las recomendaciones NICE de WHtR son para adultos con IMC < 35.
 
 ### Método y fórmula
 
 WHR = cintura / cadera; WHtR = cintura / altura. Mida cintura entre la última costilla y la parte superior de la pelvis tras una espiración natural, y cadera en su parte más ancha. VAI añade peso, triglicéridos y HDL en mmol/L según Amato (2010).
 
-WHtR = Cintura / Altura; WHR = Cintura / Cadera; VAI (Hombres) = (Cintura/(39,68+1,88×IMC)) × (TG/1,03) × (1,31/HDL); VAI (Mujeres) = (Cintura/(35,58+1,89×IMC)) × (TG/0,81) × (1,52/HDL).
+WHtR = Cintura / Altura; WHR = Cintura / Cadera; VAI (Hombres) = (Cintura/(39,68+1,88×IMC)) × (TG/1,03) × (1,31/HDL); VAI (Mujeres) = (Cintura/(36,58+1,89×IMC)) × (TG/0,81) × (1,52/HDL).
 
 ### Limitaciones
 

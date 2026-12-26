@@ -11,14 +11,14 @@ WHR = bel / son; WHtR = bel / bo‘y. Belni pastki qovurg‘a va tos tepasining 
 ### Foydalanish tartibi
 
 1. Boshlang‘ich ma’lumotlarni kiriting: WHR = bel / son; WHtR = bel / bo‘y. Belni pastki qovurg‘a va tos tepasining o‘rtasida tabiiy nafas chiqarilgach, sonni eng keng joyda o‘lchang. VAI vazn, TG va HDL ni mmol/L da Amato (2010) bo‘yicha qo‘llaydi.
-2. Parametrlarni aniqlashtiring: WHtR = Bel / Bo‘y; WHR = Bel / Dumba; VAI (Erkak) = (Bel/(39.68+1.88×TMI)) × (TG/1.03) × (1.31/HDL); VAI (Ayol) = (Bel/(35.58+1.89×TMI)) × (TG/0.81) × (1.52/HDL).
+2. Parametrlarni aniqlashtiring: WHtR = Bel / Bo‘y; WHR = Bel / Dumba; VAI (Erkak) = (Bel/(39.68+1.88×TMI)) × (TG/1.03) × (1.31/HDL); VAI (Ayol) = (Bel/(36.58+1.89×TMI)) × (TG/0.81) × (1.52/HDL).
 3. Natijani o‘qing: Indekslar visseral yog‘ni bevosita o‘lchamaydi. Past WHtR vazn yetishmasligini aniqlamaydi; WHR va VAI universal toifalari berilmaydi. NICE WHtR tavsiyalari TMI < 35 kattalarga tegishli.
 
 ### Usul va formula
 
 WHR = bel / son; WHtR = bel / bo‘y. Belni pastki qovurg‘a va tos tepasining o‘rtasida tabiiy nafas chiqarilgach, sonni eng keng joyda o‘lchang. VAI vazn, TG va HDL ni mmol/L da Amato (2010) bo‘yicha qo‘llaydi.
 
-WHtR = Bel / Bo‘y; WHR = Bel / Dumba; VAI (Erkak) = (Bel/(39.68+1.88×TMI)) × (TG/1.03) × (1.31/HDL); VAI (Ayol) = (Bel/(35.58+1.89×TMI)) × (TG/0.81) × (1.52/HDL).
+WHtR = Bel / Bo‘y; WHR = Bel / Dumba; VAI (Erkak) = (Bel/(39.68+1.88×TMI)) × (TG/1.03) × (1.31/HDL); VAI (Ayol) = (Bel/(36.58+1.89×TMI)) × (TG/0.81) × (1.52/HDL).
 
 ### Cheklovlar
 

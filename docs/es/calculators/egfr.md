@@ -12,7 +12,7 @@ TFG estimada por CKD-EPI 2021 (creatinina, opcionalmente cistatina C), aclaramie
 
 1. Introduzca los datos iniciales: La tasa de filtrado glomerular es el principal indicador de la función renal. La ecuación CKD-EPI 2021 (Inker et al., NEJM) la deriva de la creatinina sérica, la edad y el sexo sin el coeficiente racial, retirado de la práctica. Si se dispone de cistatina C se usa la ecuación combinada CKD-EPI 2021 cr-cys, más precisa en personas con masa muscular atípica (deportistas, sarcopenia, amputaciones, veganos). La calculadora muestra además el aclaramiento de creatinina por Cockcroft-Gault, aún usado para dosificar fármacos, y el estadio de ERC G1–G5 según KDIGO.
 2. Ajuste los parámetros: eGFRcr = 142 × min(Scr/κ, 1)^α × max(Scr/κ, 1)^−1,200 × 0,9938^Edad × 1,012 [mujer]
-κ = 0,7 (mujer) / 0,9 (hombre);  α = −0,241 (mujer) / −0,302 (hombre);  Scr — creatinina, mg/dL (= µmol/L / 88,4)
+κ = 0,7 (mujer) / 0,9 (hombre);  α = −0,241 (mujer) / −0,302 (hombre) [eGFRcr], −0,219 (mujer) / −0,144 (hombre) [eGFRcr-cys];  Scr — creatinina, mg/dL (= µmol/L / 88,4)
 eGFRcr-cys = 135 × min(Scr/κ,1)^α × max(Scr/κ,1)^−0,544 × min(Scys/0,8,1)^−0,323 × max(Scys/0,8,1)^−0,778 × 0,9961^Edad × 0,963 [mujer]
 Cockcroft-Gault (mL/min) = (140 − Edad) × Peso (kg) × 0,85 [mujer] / (72 × Scr, mg/dL)
 3. Lea el resultado: CKD-EPI 2021 estima el filtrado; Cockcroft–Gault estima el aclaramiento de creatinina en mL/min sin indexarlo a superficie corporal. La enfermedad renal crónica requiere alteraciones persistentes durante al menos tres meses; un valor aislado no determina la necesidad de diálisis.
@@ -22,7 +22,7 @@ Cockcroft-Gault (mL/min) = (140 − Edad) × Peso (kg) × 0,85 [mujer] / (72 × 
 La tasa de filtrado glomerular es el principal indicador de la función renal. La ecuación CKD-EPI 2021 (Inker et al., NEJM) la deriva de la creatinina sérica, la edad y el sexo sin el coeficiente racial, retirado de la práctica. Si se dispone de cistatina C se usa la ecuación combinada CKD-EPI 2021 cr-cys, más precisa en personas con masa muscular atípica (deportistas, sarcopenia, amputaciones, veganos). La calculadora muestra además el aclaramiento de creatinina por Cockcroft-Gault, aún usado para dosificar fármacos, y el estadio de ERC G1–G5 según KDIGO.
 
 eGFRcr = 142 × min(Scr/κ, 1)^α × max(Scr/κ, 1)^−1,200 × 0,9938^Edad × 1,012 [mujer]
-κ = 0,7 (mujer) / 0,9 (hombre);  α = −0,241 (mujer) / −0,302 (hombre);  Scr — creatinina, mg/dL (= µmol/L / 88,4)
+κ = 0,7 (mujer) / 0,9 (hombre);  α = −0,241 (mujer) / −0,302 (hombre) [eGFRcr], −0,219 (mujer) / −0,144 (hombre) [eGFRcr-cys];  Scr — creatinina, mg/dL (= µmol/L / 88,4)
 eGFRcr-cys = 135 × min(Scr/κ,1)^α × max(Scr/κ,1)^−0,544 × min(Scys/0,8,1)^−0,323 × max(Scys/0,8,1)^−0,778 × 0,9961^Edad × 0,963 [mujer]
 Cockcroft-Gault (mL/min) = (140 − Edad) × Peso (kg) × 0,85 [mujer] / (72 × Scr, mg/dL)
 

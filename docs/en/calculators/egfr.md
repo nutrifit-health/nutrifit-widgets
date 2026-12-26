@@ -12,7 +12,7 @@ Estimated GFR by CKD-EPI 2021 (creatinine, optionally cystatin C), Cockcroft–G
 
 1. Enter the starting values: Glomerular filtration rate is the key measure of kidney function. The CKD-EPI 2021 equation (Inker et al., NEJM) derives it from serum creatinine, age and sex without the race coefficient, which has been removed from practice. When cystatin C is available the combined CKD-EPI 2021 cr-cys equation is used — more accurate in people with atypical muscle mass (athletes, sarcopenia, amputation, vegans). The calculator also shows Cockcroft–Gault creatinine clearance, still used for drug dosing, and the KDIGO CKD stage G1–G5.
 2. Adjust the parameters: eGFRcr = 142 × min(Scr/κ, 1)^α × max(Scr/κ, 1)^−1.200 × 0.9938^Age × 1.012 [female]
-κ = 0.7 (female) / 0.9 (male);  α = −0.241 (female) / −0.302 (male);  Scr — creatinine, mg/dL (= µmol/L / 88.4)
+κ = 0.7 (female) / 0.9 (male);  α = −0.241 (female) / −0.302 (male) [eGFRcr], −0.219 (female) / −0.144 (male) [eGFRcr-cys];  Scr — creatinine, mg/dL (= µmol/L / 88.4)
 eGFRcr-cys = 135 × min(Scr/κ,1)^α × max(Scr/κ,1)^−0.544 × min(Scys/0.8,1)^−0.323 × max(Scys/0.8,1)^−0.778 × 0.9961^Age × 0.963 [female]
 Cockcroft–Gault (mL/min) = (140 − Age) × Weight (kg) × 0.85 [female] / (72 × Scr, mg/dL)
 3. Read the result: CKD-EPI 2021 estimates GFR; Cockcroft–Gault estimates creatinine clearance in mL/min without body surface indexing. CKD requires evidence of chronic kidney abnormalities for at least three months; a single value cannot determine the need for dialysis.
@@ -22,7 +22,7 @@ Cockcroft–Gault (mL/min) = (140 − Age) × Weight (kg) × 0.85 [female] / (72
 Glomerular filtration rate is the key measure of kidney function. The CKD-EPI 2021 equation (Inker et al., NEJM) derives it from serum creatinine, age and sex without the race coefficient, which has been removed from practice. When cystatin C is available the combined CKD-EPI 2021 cr-cys equation is used — more accurate in people with atypical muscle mass (athletes, sarcopenia, amputation, vegans). The calculator also shows Cockcroft–Gault creatinine clearance, still used for drug dosing, and the KDIGO CKD stage G1–G5.
 
 eGFRcr = 142 × min(Scr/κ, 1)^α × max(Scr/κ, 1)^−1.200 × 0.9938^Age × 1.012 [female]
-κ = 0.7 (female) / 0.9 (male);  α = −0.241 (female) / −0.302 (male);  Scr — creatinine, mg/dL (= µmol/L / 88.4)
+κ = 0.7 (female) / 0.9 (male);  α = −0.241 (female) / −0.302 (male) [eGFRcr], −0.219 (female) / −0.144 (male) [eGFRcr-cys];  Scr — creatinine, mg/dL (= µmol/L / 88.4)
 eGFRcr-cys = 135 × min(Scr/κ,1)^α × max(Scr/κ,1)^−0.544 × min(Scys/0.8,1)^−0.323 × max(Scys/0.8,1)^−0.778 × 0.9961^Age × 0.963 [female]
 Cockcroft–Gault (mL/min) = (140 − Age) × Weight (kg) × 0.85 [female] / (72 × Scr, mg/dL)
 
